@@ -1,7 +1,7 @@
 Source: pine64-linux
 Section: pinephone
 Priority: optional
-Maintainer: Rafael Diniz <rafael@rhizomatica.org>
+Maintainer: Norayr Chilingarian <norayr@arnet.am>
 Build-Depends:
  debhelper (>= 10),
  rsync,

@@ -1,6 +1,13 @@
+pine64-linux (6.17.0-1) unstable; urgency=medium
+
+  * 6.17 from https://codeberg.org/megi/linux/src/branch/orange-pi-6.17
+
+ -- Norayr Chilingarian <norayr@arnet.am>  Tue, 30 Sep 2025 03:00:00 +0400
+
+
 pine64-linux (6.12.29-1) unstable; urgency=medium
 
-  * 6.12.29 is now building.
+  * 6.12.29 build.
 
  -- Norayr Chilingarian <norayr@arnet.am>  Mon, 8 Sep 2025 03:00:00 +0400
 
